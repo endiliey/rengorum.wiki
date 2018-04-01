@@ -11,3 +11,4 @@ relevant django tut (use older django) https://iheanyi.com/journal/user-registra
 note that someone implemented a rest version which is quite ok i guess but the front end is not that good
 https://github.com/dydokamil/django-forum-rest
 
+https://medium.com/netscape/full-stack-django-quick-start-with-jwt-auth-and-react-redux-part-i-37853685ab57
